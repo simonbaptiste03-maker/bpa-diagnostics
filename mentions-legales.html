@@ -6,12 +6,13 @@
 <title>Mentions légales et confidentialité | BPA Diagnostics</title>
 <meta name="description" content="Mentions légales et politique de confidentialité du site BPA Diagnostics, diagnostiqueur immobilier à Molles (Allier).">
 <link rel="canonical" href="https://www.bpa-diagnostics.fr/mentions-legales.html">
+<meta name="format-detection" content="telephone=no">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Public+Sans:wght@400;500;600&display=swap">
+<link rel="preload" href="/fonts/public-sans-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+  @font-face{font-family:'Archivo';font-style:normal;font-display:swap;font-weight:100 900;src:url(/fonts/archivo-latin-wght.woff2) format('woff2-variations'),url(/fonts/archivo-latin-wght.woff2) format('woff2');}
+  @font-face{font-family:'Public Sans';font-style:normal;font-display:swap;font-weight:100 900;src:url(/fonts/public-sans-latin-wght.woff2) format('woff2-variations'),url(/fonts/public-sans-latin-wght.woff2) format('woff2');}
   :root{--navy:#1C2B4A;--blue:#2456A6;--paper:#F7F7F4;--panel:#FFFFFF;--line:#E4E3DC;--ink-soft:#57607A;
     --font-head:'Archivo','Helvetica Neue',Arial,sans-serif;--font-body:'Public Sans',-apple-system,Helvetica,Arial,sans-serif;}
   *{box-sizing:border-box;}
@@ -26,7 +27,7 @@
   main{padding:44px 0 64px;}
   h1{font-family:var(--font-head);font-size:clamp(28px,5vw,38px);line-height:1.15;margin:0 0 8px;}
   .sub{color:var(--ink-soft);margin:0 0 32px;}
-  h2{font-family:var(--font-head);font-size:21px;margin:36px 0 10px;padding-top:24px;border-top:1px solid var(--line);}
+  h2{font-family:var(--font-head);font-size:21px;margin:36px 0 10px;padding-top:24px;border-top:1px solid var(--line);scroll-margin-top:16px;}
   h2:first-of-type{border-top:none;padding-top:0;}
   p,li{color:#2F3A52;}
   ul{padding-left:20px;margin:8px 0 14px;}
@@ -40,50 +41,52 @@
 <body>
 <header>
   <div class="wrap top">
-    <a class="brand" href="/"><img src="img/logo.png" alt="Logo BPA Diagnostics" width="394" height="220"><span>BPA Diagnostics</span></a>
+    <a class="brand" href="/"><picture><source srcset="img/logo-200.webp" type="image/webp"><img src="img/logo-200.png" alt="Logo BPA Diagnostics" width="200" height="112"></picture><span>BPA Diagnostics</span></a>
     <a class="back" href="/">← Retour au site</a>
   </div>
 </header>
 
 <main class="wrap">
   <h1>Mentions légales et confidentialité</h1>
-  <p class="sub">Informations sur l'éditeur du site et sur l'utilisation de vos données.</p>
+  <p class="sub">Informations sur l’éditeur du site et sur l’utilisation de vos données.</p>
 
   <h2>Éditeur du site</h2>
   <div class="card">
-    <p><strong>BPA Diagnostics</strong> — Philippe Chatard</p>
-    <p>12 route de Cusset, 03300 Molles</p>
-    <p>SIREN : 101 944 437</p>
-    <p>Téléphone : <a href="tel:+33625041759">06 25 04 17 59</a></p>
-    <p>Email : <a href="mailto:contact@bpa-diagnostics.fr">contact@bpa-diagnostics.fr</a></p>
-    <p>Assurance responsabilité civile professionnelle : AXA, contrat n°11470197904</p>
+    <p><strong>BPA Diagnostics</strong>, société à responsabilité limitée (SARL) au capital de 1&nbsp;000&nbsp;€</p>
+    <p>Siège social&nbsp;: 12 route de Cusset, 03300 Molles</p>
+    <p>RCS Cusset 101&nbsp;944&nbsp;437 — SIRET 101&nbsp;944&nbsp;437&nbsp;00017</p>
+    <p>TVA intracommunautaire&nbsp;: FR83101944437</p>
+    <p>Téléphone&nbsp;: <a href="tel:+33625041759">06&nbsp;25&nbsp;04&nbsp;17&nbsp;59</a></p>
+    <p>Email&nbsp;: <a href="mailto:contact@bpa-diagnostics.fr">contact@bpa-diagnostics.fr</a></p>
+    <p>Assurance responsabilité civile professionnelle&nbsp;: AXA, contrat n°&nbsp;11470197904</p>
   </div>
-  <p>Directeur de la publication : Philippe Chatard.</p>
-  <p>Conception et réalisation du site : Baptiste Simon.</p>
+  <p>Directeur de la publication&nbsp;: Philippe Chatard, gérant.</p>
+  <p>Conception et réalisation du site&nbsp;: Baptiste Simon.</p>
 
   <h2>Hébergement</h2>
   <div class="card">
     <p><strong>Vercel Inc.</strong></p>
     <p>440 N Barranca Ave #4133, Covina, CA 91723, États-Unis</p>
-    <p><a href="https://vercel.com" rel="noopener">vercel.com</a></p>
+    <p>Contact&nbsp;: <a href="https://vercel.com/contact" rel="noopener">vercel.com/contact</a></p>
   </div>
 
   <h2>Propriété intellectuelle</h2>
   <p>Les textes, le logo et les visuels de ce site appartiennent à BPA Diagnostics. Toute reproduction, même partielle, sans autorisation préalable est interdite.</p>
 
-  <h2>Vos données personnelles</h2>
-  <p><strong>Quelles données ?</strong> Lorsque vous remplissez le formulaire de demande de devis, nous recueillons votre nom, votre téléphone, votre email si vous le donnez, et les informations sur le bien concerné (type, commune, surface, date du permis de construire, diagnostics souhaités, précisions).</p>
-  <p><strong>Pourquoi ?</strong> Uniquement pour répondre à votre demande : vous recontacter, établir votre devis et organiser l'intervention. Ce traitement repose sur votre demande (mesures précontractuelles).</p>
-  <p><strong>Qui les reçoit ?</strong> Philippe Chatard (BPA Diagnostics), seul. Votre demande lui est transmise par email via le service d'envoi de formulaires FormSubmit. Vos données ne sont jamais vendues ni utilisées à des fins publicitaires.</p>
-  <p><strong>Combien de temps ?</strong> Au maximum 3 ans après notre dernier échange si votre demande n'aboutit pas à une mission. Si elle aboutit, les données sont conservées le temps de la relation et des obligations légales liées aux diagnostics.</p>
+  <h2 id="donnees">Vos données personnelles</h2>
+  <p><strong>Qui est responsable&nbsp;?</strong> BPA Diagnostics, représentée par Philippe Chatard, aux coordonnées indiquées ci-dessus.</p>
+  <p><strong>Quelles données&nbsp;?</strong> Lorsque vous remplissez le formulaire de demande de devis, nous recueillons votre nom, votre téléphone, votre email si vous le donnez, et les informations sur le bien concerné (type, commune, surface, date du permis de construire, copropriété, installations de gaz et d’électricité, diagnostics souhaités, précisions).</p>
+  <p><strong>Pourquoi&nbsp;?</strong> Uniquement pour répondre à votre demande&nbsp;: vous recontacter, établir votre devis et organiser l’intervention. Ce traitement repose sur votre demande (mesures précontractuelles). Le nom et le téléphone sont nécessaires pour vous rappeler&nbsp;; les autres champs sont facultatifs.</p>
+  <p><strong>Qui les reçoit&nbsp;?</strong> Seul BPA Diagnostics les exploite. Pour arriver jusqu’à sa messagerie, votre demande passe par deux prestataires techniques&nbsp;: Vercel, qui héberge le site, et FormSubmit (formsubmit.co), qui achemine le formulaire par email. Ces prestataires peuvent traiter les données hors de l’Union européenne, notamment aux États-Unis. Vos données ne sont jamais vendues ni utilisées à des fins publicitaires.</p>
+  <p><strong>Combien de temps&nbsp;?</strong> Au maximum 3&nbsp;ans après notre dernier échange si votre demande n’aboutit pas à une mission. Si elle aboutit, les données sont conservées le temps de la relation et des obligations légales liées aux diagnostics.</p>
   <p><strong>Vos droits.</strong> Vous pouvez à tout moment demander à consulter, corriger ou supprimer vos données, ou vous opposer à leur utilisation, en écrivant à <a href="mailto:contact@bpa-diagnostics.fr">contact@bpa-diagnostics.fr</a>. Si vous estimez que vos droits ne sont pas respectés, vous pouvez adresser une réclamation à la CNIL (<a href="https://www.cnil.fr" rel="noopener">cnil.fr</a>).</p>
 
   <h2>Cookies</h2>
-  <p>Ce site ne dépose aucun cookie publicitaire ni de mesure d'audience. Les polices de caractères sont chargées depuis le service Google Fonts, qui reçoit à cette occasion l'adresse IP de votre appareil.</p>
+  <p>Ce site ne dépose aucun cookie et n’utilise aucun outil de mesure d’audience ni de publicité. Les polices de caractères sont hébergées sur le site lui-même&nbsp;: aucune donnée n’est envoyée à un service tiers lors de votre visite.</p>
 </main>
 
 <footer>
-  <div class="wrap">© BPA Diagnostics — Philippe Chatard · SIREN 101 944 437 · <a href="/">Retour à l'accueil</a></div>
+  <div class="wrap">© BPA Diagnostics — SARL · RCS Cusset 101&nbsp;944&nbsp;437 · <a href="/">Retour à l’accueil</a></div>
 </footer>
 </body>
 </html>
