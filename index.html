@@ -71,11 +71,10 @@
   .brand img{height:54px;width:auto;}
   .brand .name{font-family:var(--font-head);font-size:19px;font-weight:800;letter-spacing:-.01em;white-space:nowrap;}
   .brand .name span{color:var(--blue);}
-  nav{display:none;gap:26px;font-size:14.5px;font-weight:600;}
-  nav a{text-decoration:none;border-bottom:2px solid transparent;padding-bottom:3px;}
-  nav a:hover{border-color:var(--g-c);}
-  nav a{white-space:nowrap;}
-  @media (min-width:1024px){ nav{display:flex;} }
+  .headbar nav{display:none;gap:26px;font-size:14.5px;font-weight:600;}
+  .headbar nav a{text-decoration:none;border-bottom:2px solid transparent;padding-bottom:3px;white-space:nowrap;}
+  .headbar nav a:hover{border-color:var(--g-c);}
+  @media (min-width:1024px){ .headbar nav{display:flex;} }
   .head-actions{display:flex;align-items:center;gap:12px;flex-wrap:nowrap;justify-content:flex-end;}
   .head-actions .btn-mail{display:none;}
   .head-actions .btn{white-space:nowrap;}
@@ -97,9 +96,16 @@
   @media (min-width:960px){ .call-label{display:none;} }
   .menu-btn{display:inline-flex;border-radius:8px;border:1.5px solid var(--navy);background:none;padding:9px 11px;cursor:pointer;color:var(--navy);}
   @media (min-width:1024px){ .menu-btn{display:none;} }
-  .mobile-nav{padding:8px 0 18px;display:flex;flex-direction:column;gap:14px;}
-  .mobile-nav a{text-decoration:none;color:var(--navy);font-size:15.5px;font-weight:600;}
-  .mobile-nav a.call-link{color:#15803D;}
+  .menu-btn .i-close{display:none;}
+  .menu-btn[aria-expanded="true"] .i-open{display:none;}
+  .menu-btn[aria-expanded="true"] .i-close{display:block;}
+  .mobile-nav{position:absolute;left:0;right:0;top:100%;display:flex;flex-direction:column;padding-block:6px 20px;background:#F7F7F4;border-bottom:1px solid var(--line);box-shadow:0 22px 34px -22px rgba(28,43,74,.45);max-height:calc(100vh - 90px);max-height:calc(100dvh - 90px);overflow-y:auto;overscroll-behavior:contain;}
+  .mobile-nav a{text-decoration:none;color:var(--navy);font-size:17px;font-weight:600;padding:14px 0;border-bottom:1px solid var(--line);}
+  .mobile-nav a:hover{color:var(--blue);}
+  .mobile-nav .menu-ctas{display:grid;gap:10px;margin-top:16px;}
+  .mobile-nav .menu-ctas .btn{justify-content:center;border-bottom:none;padding:14px 18px;font-size:16px;}
+  .mobile-nav .menu-ctas .btn-solid,.mobile-nav .menu-ctas .btn-call{color:#fff;}
+  @media (min-width:560px){ .mobile-nav .menu-ctas{grid-template-columns:1fr 1fr;} }
 
   .hero{padding-block:56px 40px;}
   .hero-grid{display:grid;gap:40px;}
@@ -241,9 +247,7 @@
     .menu-btn{padding:11px 12px;}
     .head-actions .btn-solid{font-size:15px;padding:12px 16px;}
     .menu-btn svg{width:22px;height:22px;}
-    .mobile-nav{gap:4px;padding:6px 0 18px;}
-    .mobile-nav a{font-size:19px;padding:12px 0;border-bottom:1px solid var(--line);}
-    .mobile-nav a:last-child{border-bottom:none;}
+    .mobile-nav a{font-size:19px;}
 
     .btn{font-size:16.5px;padding:15px 22px;border-radius:10px;}
     .hero{padding-block:40px 36px;}
@@ -341,18 +345,20 @@
       <a class="btn btn-solid" href="#devis">Demander un devis</a>
       <a class="call-btn" href="tel:+33625041759" aria-label="Appeler le 06 25 04 17 59"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
       <button class="menu-btn" id="menuBtn" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileNav">
-        <svg width="16" height="16" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><line x1="1" y1="4" x2="17" y2="4"/><line x1="1" y1="9" x2="17" y2="9"/><line x1="1" y1="14" x2="17" y2="14"/></svg>
+        <svg class="i-open" width="16" height="16" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><line x1="1" y1="4" x2="17" y2="4"/><line x1="1" y1="9" x2="17" y2="9"/><line x1="1" y1="14" x2="17" y2="14"/></svg><svg class="i-close" width="16" height="16" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="3" x2="15" y2="15"/><line x1="15" y1="3" x2="3" y2="15"/></svg>
       </button>
     </div>
   </div>
-  <div class="wrap mobile-nav" id="mobileNav" hidden>
+  <nav class="wrap mobile-nav" id="mobileNav" aria-label="Menu" hidden>
     <a href="#diagnostics">Diagnostics</a>
     <a href="#zone">Zone d’intervention</a>
     <a href="#faq">Questions</a>
-    <a class="call-link" href="tel:+33625041759">Appeler le 06 25 04 17 59</a>
     <a href="mailto:contact@bpa-diagnostics.fr?subject=Contact%20depuis%20le%20site&amp;body=Bonjour%20Monsieur%20Chatard%2C%0A%0A%0A%0ACordialement%2C">Envoyer un mail</a>
-    <a href="#devis">Demander un devis</a>
-  </div>
+    <div class="menu-ctas">
+      <a class="btn btn-solid" href="#devis">Demander un devis</a>
+      <a class="btn btn-call" href="tel:+33625041759">Appeler le 06 25 04 17 59</a>
+    </div>
+  </nav>
 </header>
 
 <main id="top">
@@ -685,6 +691,6 @@
   </div>
 </footer>
 
-<script src="js/site.js?v=20261230" defer></script>
+<script src="js/site.js?v=20261230-2" defer></script>
 </body>
 </html>

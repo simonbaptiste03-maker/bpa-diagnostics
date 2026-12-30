@@ -14,6 +14,8 @@
   });
   mobileNav.querySelectorAll('a').forEach(function(a){ a.addEventListener('click',closeMenu); });
   document.addEventListener('keydown',function(e){ if(e.key==='Escape' && !mobileNav.hidden){ closeMenu(); menuBtn.focus(); } });
+  document.addEventListener('click',function(e){ if(!mobileNav.hidden && !e.target.closest('header')) closeMenu(); });
+  window.addEventListener('resize',function(){ if(!mobileNav.hidden && innerWidth>=1024) closeMenu(); });
 
   /* ----- Filtre des diagnostics (les fiches sont écrites dans la page) ----- */
   var cards=document.querySelectorAll('#diagGrid .diag-card');
